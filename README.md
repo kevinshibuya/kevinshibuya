@@ -1,8 +1,8 @@
-<a href="https://kevinshibuya.com"><img src="assets/readme/hero.svg" width="1920" height="660" alt="kevin shibuya. software engineer, full-stack."></a>
+<a href="https://kevinshibuya.com"><img src="assets/readme/hero.svg" width="1920" height="660" alt="kevin shibuya. software engineer, ai and full-stack."></a>
 
-I build interactive products for the web and the tools around them. seven years of react and typescript in brazil, australia and the us, with node, nestjs, .net and postgres behind them. these days most of my time goes into products built with ai agents, and into the gates that check what they write.
+I build software next to the people who use it. seven years of react and typescript in brazil, australia and the us, with node, nestjs and postgres behind them. at nathlabs i'm the ai engineer on a new erp for a furniture factory. i write go for the factory floor and review the team's ai-written code with a python cli i built. before that i was the grupo rbs newsroom's only engineer.
 
-react · typescript · next.js · node.js · nestjs · .net · postgres · d3 · firebase · gcp
+typescript · python · go · react · next.js · node.js · nestjs · postgres · aws · bigquery · d3 · gcp
 
 <h3><a href="#gh-dark-mode-only"><img src="assets/readme/heading-now-building-dark.svg#gh-dark-mode-only" width="1760" height="152" alt="now building"></a><a href="#gh-light-mode-only"><img src="assets/readme/heading-now-building-light.svg#gh-light-mode-only" width="1760" height="152" alt="now building"></a></h3>
 
