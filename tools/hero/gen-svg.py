@@ -7,7 +7,7 @@ L = N / fps                      # loop seconds
 slot = 100 / N                   # percent of the loop one frame owns
 font = base64.b64encode(open(FONT, 'rb').read()).decode()
 # One role line, as on the site since version 4. More than one would rotate, R seconds each.
-roles = ['software engineer · full-stack']
+roles = ['software engineer · ai &amp; full-stack']
 R = 5.0
 RT = R * len(roles)
 pc = lambda s: f'{100 * s / RT:.3f}%'
@@ -28,7 +28,7 @@ text{{font-family:PJS,system-ui,sans-serif;fill:#F9F4EC}}
 @media (prefers-reduced-motion:reduce){{.f,.fc,.role,.rise{{animation:none}}.f0{{animation:none;opacity:1}}.role:first-of-type{{opacity:1}}}}
 '''
 o = [f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 440" width="1280" height="440" role="img" aria-labelledby="t">',
-     '<title id="t">kevin shibuya. software engineer, full-stack.</title>', f'<style>{css}</style>',
+     '<title id="t">kevin shibuya. software engineer, ai and full-stack.</title>', f'<style>{css}</style>',
      '<defs><clipPath id="m0"><rect x="0" y="93" width="1280" height="35"/></clipPath><clipPath id="m1"><rect x="0" y="141.1" width="1280" height="121.5"/></clipPath><clipPath id="m2"><rect x="0" y="262.6" width="1280" height="145.4"/></clipPath></defs>',
      '<rect width="1280" height="440" fill="#D94300"/>']
 for i, j in enumerate(d['jpegs']):
